@@ -2,6 +2,9 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   background: #1f1f1f;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 header {
@@ -21,10 +24,12 @@ header input {
 }
 
 #lista-projetos {
+  flex: 1;
   padding: 20px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-content: flex-start;
   gap: 20px;
 }
 
